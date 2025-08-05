@@ -1,0 +1,114 @@
+[*]
+[*] GTKWave Analyzer v3.3.120 (w)1999-2024 BSI
+[*] Mon Nov 18 18:51:22 2024
+[*]
+[dumpfile] "/home/zeuzo/Projects/RISC-V/dump.vcd"
+[dumpfile_mtime] "Mon Nov 18 18:42:14 2024"
+[dumpfile_size] 7487
+[savefile] "/home/zeuzo/Projects/RISC-V/waveform.gtkw"
+[timestart] 0
+[size] 1920 1080
+[pos] -1 -1
+*-3.955464 322 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] Single_Cycle_Top_tb.
+[treeopen] Single_Cycle_Top_tb.Single_Cycle_Top.
+[sst_width] 273
+[signals_width] 190
+[sst_expanded] 1
+[sst_vpaned_height] 328
+@28
+Single_Cycle_Top_tb.clk
+Single_Cycle_Top_tb.rst
+@800200
+-PC
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.PC.PC[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.PC.PC_Next[31:0]
+@1000200
+-PC
+@800200
+-Instruction Memory
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Instruction_Memory.A[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Instruction_Memory.RD[31:0]
+@1000200
+-Instruction Memory
+@800200
+-PC Adder
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.PC_Adder.a[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.PC_Adder.c[31:0]
+@1000200
+-PC Adder
+@800200
+-Sign Extend
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Sign_Extend.In[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Sign_Extend.Imm_Ext[31:0]
+@1000200
+-Sign Extend
+@800200
+-Register File
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.A1[4:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.A2[4:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.A3[4:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.RD1[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.RD2[31:0]
+@28
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.WE3
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Register_File.WD3[31:0]
+@1000200
+-Register File
+@800200
+-ALU
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.ALU.A[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.ALU.B[31:0]
+@28
+Single_Cycle_Top_tb.Single_Cycle_Top.ALU.ALUControl[2:0]
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.ALU.Result[31:0]
+@1000200
+-ALU
+@800200
+-Control Unit
+@200
+-
+@28
+Single_Cycle_Top_tb.Single_Cycle_Top.Control_Unit_Top.Op[6:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Control_Unit_Top.funct3[2:0]
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Control_Unit_Top.funct7[6:0]
+@28
+Single_Cycle_Top_tb.Single_Cycle_Top.Control_Unit_Top.ALUControl[2:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Control_Unit_Top.RegWrite
+@1000200
+-Control Unit
+@800200
+-Data Memory
+@200
+-
+@22
+Single_Cycle_Top_tb.Single_Cycle_Top.Data_Memory.A[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Data_Memory.RD[31:0]
+Single_Cycle_Top_tb.Single_Cycle_Top.Data_Memory.WD[31:0]
+@28
+Single_Cycle_Top_tb.Single_Cycle_Top.Data_Memory.WE
+@1000200
+-Data Memory
+[pattern_trace] 1
+[pattern_trace] 0
